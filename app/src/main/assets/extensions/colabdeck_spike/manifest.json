@@ -1,0 +1,10 @@
+{
+ "manifest_version":2, "name":"ColabDeck Spike", "version":"1.1",
+ "browser_specific_settings":{"gecko":{"id":"spike@colabdeck.app"}},
+ "permissions":["geckoViewAddons","nativeMessaging","*://colab.research.google.com/*","*://*.googleusercontent.com/*","*://*.trycloudflare.com/*","*://*.gradio.live/*"],
+ "background":{"scripts":["background.js"]},
+ "content_scripts":[{
+    "matches":["*://colab.research.google.com/*","*://*.googleusercontent.com/*"],
+    "all_frames":true,"match_about_blank":true,"js":["scanner.js"],"run_at":"document_end"
+ }]
+}
