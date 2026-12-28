@@ -1,0 +1,6 @@
+gate,minutes,android,xos,network,pid_before,pid_after,main_pss_before_MiB,main_pss_after_MiB,battery_before_pct,battery_after_pct,drain_pp,websocket,manual_reconnect,result,notes
+auth,,,,,,,,,,,,,,PENDING,
+iframe,,,,,,,,,,,,,,PENDING,
+screen_off,3,,,,,,,,,,,,,PENDING,
+screen_off,15,,,,,,,,,,,,,PENDING,
+screen_off,30,,,,,,,,,,,,,PENDING,
